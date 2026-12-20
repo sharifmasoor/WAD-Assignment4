@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Food Assistant | Al Karam Kebab</title>
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../css/assistant.css">
+    <script src="../../index.js" defer></script>
+    <script src="../js/assistant.js" defer></script>
+</head>
+<body data-page="assistant" data-root="../../">
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">SMART FOOD GUIDE</span>
+            <h1>Meet Your AI Food Assistant</h1>
+            <p>
+                Not sure what to eat today? Choose your taste and discover
+                delicious food suggestions from Al Karam Kebab!
+            </p>
+        </section>
+
+        <section class="assistant-box">
+
+            <div class="assistant-heading">
+                <div class="assistant-icon">
+                    <img src="../../assets/images/menu.jpg" alt="Menu Icon">
+                </div>
+                <div>
+                    <h2>Let's Find Your Perfect Meal</h2>
+                    <p>Tell the assistant what you feel like eating.</p>
+                </div>
+            </div>
+
+            <form id="ask-form" class="ask-form" novalidate>
+                <label for="ask-input"><h3>What are you in the mood for?</h3></label>
+                <div class="ask-box">
+                    <textarea id="ask-input" maxlength="300" rows="3"
+                        placeholder="Example: something spicy with chicken under Rs 1000"></textarea>
+                    <button type="submit" class="ask-send" id="ask-button">Ask the assistant</button>
+                </div>
+
+                <div class="chips" id="chips">
+                    <button type="button" class="chip" data-prompt="I want something with chicken">Chicken</button>
+                    <button type="button" class="chip" data-prompt="I want a beef meal">Beef</button>
+                    <button type="button" class="chip" data-prompt="I want something spicy">Spicy food</button>
+                    <button type="button" class="chip" data-prompt="The cheapest filling meal you have">Budget friendly</button>
+                    <button type="button" class="chip" data-prompt="A meal for a family of five">Family meals</button>
+                </div>
+
+            </form>
+
+            <div class="ai-result" id="ai-result" aria-live="polite"></div>
+
+            <a class="cart-bar" id="cart-bar" href="menu.html#cart-section">Cart: 0 items | Rs 0 - View cart and checkout</a>
+
+            <p class="demo-note">
+                Suggestions come from our live menu. Check the menu page for availability and to place your order.
+            </p>
+
+        </section>
+
+        <section class="how-it-works">
+            <h2>How Your Food Assistant Works</h2>
+
+            <div class="steps">
+                <div class="step">
+                    <span>01</span>
+                    <h3>Describe Your Craving</h3>
+                    <p>Type what you want, or tap a quick option.</p>
+                </div>
+
+                <div class="step">
+                    <span>02</span>
+                    <h3>Get AI Suggestions</h3>
+                    <p>The assistant picks items from our real menu.</p>
+                </div>
+
+                <div class="step">
+                    <span>03</span>
+                    <h3>Explore the Menu</h3>
+                    <p>Visit our menu to explore available food options.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

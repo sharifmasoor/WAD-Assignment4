@@ -1,0 +1,13 @@
+{
+  "name": "wad-assignment4",
+  "version": "1.0.0",
+  "description": "Al Karam Kebab - restaurant website with MongoDB Atlas and a Gemini AI assistant",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "seed": "node --env-file=.env scripts/seed.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}
